@@ -1,6 +1,6 @@
-# PDS Financeiro
+# Filtros Digitais em Séries Financeiras
 
-**Filtros digitais e detecção de anomalias em séries financeiras**
+**Butterworth, análise espectral e detecção de anomalias**
 
 Aplicativo desktop em Python desenvolvido na disciplina de Processamento Digital de Sinais da UNIFESSPA. A interface permite comparar o fechamento diário de um ativo com a série suavizada por um filtro Butterworth, investigar os desvios no resíduo e acompanhar o cálculo de uma amostra.
 
@@ -38,8 +38,8 @@ Use Python 3.10 ou superior com Tkinter. No Linux, instale o pacote Tk da sua di
 **Windows (PowerShell)**
 
 ```powershell
-git clone https://github.com/jogalo-2/PDS_Financeiro.git
-cd PDS_Financeiro
+git clone https://github.com/jogalo-2/filtros-digitais-series-financeiras.git
+cd filtros-digitais-series-financeiras
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe codigo/main.py
@@ -48,8 +48,8 @@ python -m venv .venv
 **Linux e macOS**
 
 ```bash
-git clone https://github.com/jogalo-2/PDS_Financeiro.git
-cd PDS_Financeiro
+git clone https://github.com/jogalo-2/filtros-digitais-series-financeiras.git
+cd filtros-digitais-series-financeiras
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python codigo/main.py
