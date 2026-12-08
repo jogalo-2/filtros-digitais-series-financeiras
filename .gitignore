@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Build e executáveis
+*.exe
+build/
+dist/
+*.spec
+
+# Arquivos de apresentação e saídas locais
+*.pptx
+Green 3D Geometric Cryptocurrency Presentation.pdf
+relatiorio.pdf
+Explicacao_Trabalho_PDS_Butterworth.pdf
+resultados/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
